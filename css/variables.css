@@ -1,0 +1,9 @@
+/* Paleta da Carol: marrom e dourado da logo */
+:root {
+  --brand: #7a4b32; --brand-strong: #663f2a; --brand-deep: #513221; --gold: #f4e7d6; --accent: #b69c8e; --wine: #22150e; --wine-deep: #180f0a;
+  --bg-1: #fdfbf8; --bg-2: #faf4ed; --bg-3: #f6ecde; --bg-4: #663f2a; --bg-5: #5a3825; --bg-6: #513221; --bg-7: #3d2619;
+  --text: #28211e; --text-muted: #5e524c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7eee2; --line: #faf3ea;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
